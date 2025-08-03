@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphone Price vs. Rating</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Does a Higher Price Guarantee a Better Phone?</h1>
+    <p class="subtitle">An interactive exploration of smartphone price, rating, and features.</p>
+
+    <!-- The SVG container for our D3 chart -->
+    <div id="chart-container">
+        <svg id="chart-area"></svg>
+    </div>
+
+    <!-- A div for our tooltips (initially hidden) -->
+    <div id="tooltip" class="hidden">
+        <p><strong><span id="model-name"></span></strong></p>
+        <p>Price: <span id="price-value"></span></p>
+        <p>Rating: <span id="rating-value"></span></p>
+        <p id="ram-info">RAM: <span id="ram-value"></span> GB</p>
+    </div>
+
+    <!-- Navigation buttons -->
+    <div id="navigation">
+        <button id="prev-btn">Previous</button>
+        <button id="next-btn">Next</button>
+    </div>
+
+    <!-- D3.js and d3-annotation libraries -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-annotation/2.5.1/d3-annotation.min.js"></script>
+    
+    <!-- Our custom script -->
+    <script src="script.js"></script>
+</body>
+</html>
